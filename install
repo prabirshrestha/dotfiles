@@ -354,6 +354,12 @@ else
   echo "Skipping dotfiles apply; $dotfiles_dir/configure was not found or is not executable."
 fi
 
+# Install disktree with its own installer. The Mise install starts the app
+# through the `latest` symlink, and macOS then rejects its sandbox extension.
+if [ "$platform" = "mac" ]; then
+  curl -fsSL https://huacnlee.github.io/disktree/install.sh | sh
+fi
+
 # Install the huacnlee/cargo fork into its own folder. It shares one build
 # directory across worktrees. ~/.cargo/bin keeps the rustup proxy, so msrustup
 # and rustup still pick the toolchain. Mise puts this folder first in PATH.
