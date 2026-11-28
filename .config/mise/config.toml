@@ -32,8 +32,3 @@ os = ["macos"]
 asset_pattern = "audio-v*-bin-macos-{{ arch() }}-metal.tar.gz"
 # The official archive omits executable permissions on these binaries.
 postinstall = 'chmod +x "$MISE_TOOL_INSTALL_PATH/audiocpp_cli" "$MISE_TOOL_INSTALL_PATH/audiocpp_server" "$MISE_TOOL_INSTALL_PATH/audiocpp_gguf"'
-
-[env]
-# Share build output only inside one repo and its worktrees, so crates from
-# different rustc versions do not mix.
-CARGO_SHARED_DEPS = "0"
