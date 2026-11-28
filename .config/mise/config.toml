@@ -11,6 +11,7 @@ fzf = "latest"
 gh = "latest"
 "github:vercel-labs/agent-browser" = "latest"
 "github:vercel-labs/agent-desktop" = "latest"
+"github:vercel-labs/fx" = { version = "latest", os = ["linux", "macos"] }
 "github:prabirshrestha/sshdt" = "latest"
 "github:chrisant996/clink" = { version = "latest", os = ["windows"], asset_pattern = "clink.*.zip", postinstall = "clink.bat autorun install" }
 "github:zenbu-labs/terminal-browser" = { version = "latest", os = ["linux"] }
