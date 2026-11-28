@@ -114,7 +114,6 @@ if [ "$platform" = "mac" ]; then
     freelens \
     maddada/tap/ghostex \
     ghostty \
-    lm-studio \
     anomalyco/tap/hex \
   ;
   brew upgrade --cask codex

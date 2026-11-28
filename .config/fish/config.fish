@@ -257,8 +257,6 @@ function gpr
     end
 end
 
-# Added by LM Studio CLI (lms)
-set -gx PATH $PATH $HOME/.cache/lm-studio/bin
 
 # Ensure tv is installed and configured
 if command -q tv
@@ -337,13 +335,7 @@ if test -f ~/.config/fish/local.config.fish
     source ~/.config/fish/local.config.fish
 end
 
-# Added by LM Studio CLI (lms)
-set -gx PATH $PATH $HOME/.lmstudio/bin
-# End of LM Studio CLI section
 
-# Added by LM Studio CLI (lms)
-set -gx PATH $PATH /Users/prabirshrestha/.lmstudio/bin
-# End of LM Studio CLI section
 
 # cder environment
 test -r "$HOME/.config/cder/env.fish"; and source "$HOME/.config/cder/env.fish"
