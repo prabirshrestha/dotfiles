@@ -54,6 +54,7 @@ if [ "$platform" = "mac" ]; then
 
   brew install \
     axodotdev/tap/cargo-dist \
+    pierre-borckmans/tap/clove \
     deskpad \
     fd \
     fisher \
@@ -115,6 +116,7 @@ if [ "$platform" = "mac" ]; then
     maddada/tap/ghostex \
     ghostty \
     anomalyco/tap/hex \
+    antigravity-cli \
   ;
   brew upgrade --cask codex
 
