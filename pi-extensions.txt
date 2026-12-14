@@ -1,0 +1,6 @@
+# Pi packages that ./install adds with `pi install`, one source per line.
+# Pin exact versions: Pi skips update checks for exact npm pins. Pick a
+# release older than npm's minimum release age so every machine can install it.
+# @narumitw/pi-goal: /goal keeps Pi working until goal_complete, goal_blocked,
+# or a safety limit, with goal_wait for CI and other external events.
+npm:@narumitw/pi-goal@0.55.12

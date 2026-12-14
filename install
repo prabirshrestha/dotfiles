@@ -361,6 +361,14 @@ if [ "$platform" = "mac" ]; then
   curl -fsSL https://huacnlee.github.io/disktree/install.sh | sh
 fi
 
+# Install Pi packages. `pi install` is idempotent and records each one in
+# ~/.pi/agent/settings.json, which stays machine-local because it holds auth.
+if command -v pi > /dev/null 2>&1 && [ -f "$dotfiles_dir/pi-extensions.txt" ]; then
+  grep -v '^[[:space:]]*\(#\|$\)' "$dotfiles_dir/pi-extensions.txt" | while IFS= read -r pi_source; do
+    pi install "$pi_source"
+  done
+fi
+
 if command -v cargo > /dev/null 2>&1 && ! command -v cargo-clean-all > /dev/null 2>&1; then
   cargo install cargo-clean-all
 fi
