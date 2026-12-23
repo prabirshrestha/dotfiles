@@ -14,7 +14,7 @@
     {{/if}}
     editor = vim
     untrackedCache = true
-    fsmonitor = true
+    fsmonitor = false
 
 [push]
     autoSetupRemote = true
