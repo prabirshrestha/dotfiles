@@ -15,7 +15,7 @@ gh = "latest"
 "github:prabirshrestha/sshdt" = "latest"
 "github:laravel/cli-releases" = "latest"
 # Pinned because Blood is pre-alpha and each release can break code.
-"github:anomalyco/blood" = { version = "0.0.20", os = ["linux/x64", "linux/arm64", "macos/arm64"] }
+"github:anomalyco/blood" = { version = "0.0.21", os = ["linux/x64", "linux/arm64", "macos/arm64"] }
 "github:chrisant996/clink" = { version = "latest", os = ["windows"], asset_pattern = "clink.*.zip", postinstall = "clink.bat autorun install" }
 "github:zenbu-labs/terminal-browser" = { version = "latest", os = ["linux"] }
 hunk = "latest"
